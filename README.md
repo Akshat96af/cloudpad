@@ -2,23 +2,42 @@
 
 <img src="docs/banner.svg" alt="CloudPad: play Xbox Cloud Gaming with keyboard and mouse" width="100%">
 
-# CloudPad: Keyboard & Mouse for Xbox Cloud Gaming
+<h1>CloudPad</h1>
 
-**Play Xbox Cloud Gaming (xCloud) on your PC with a keyboard and mouse, right in Chrome or Edge.**<br>
-Free, open source, no account, no tracking.
+<h3>Play Xbox Cloud Gaming with a keyboard and mouse, right in your browser.</h3>
 
-[![Latest release](https://img.shields.io/github/v/release/Akshat96af/cloudpad?label=download&color=22c3a6)](https://github.com/Akshat96af/cloudpad/releases/latest)
-[![Stars](https://img.shields.io/github/stars/Akshat96af/cloudpad?style=flat&color=ffc400)](https://github.com/Akshat96af/cloudpad/stargazers)
-[![License: MIT](https://img.shields.io/badge/license-MIT-5b8cff)](LICENSE)
-![Manifest V3](https://img.shields.io/badge/Manifest-V3-4285F4)
-![Chrome & Edge 116+](https://img.shields.io/badge/Chrome%20%26%20Edge-116%2B-34A853)
-![Data collected: none](https://img.shields.io/badge/data%20collected-none-success)
+<p>A free, open-source Chrome &amp; Edge extension that turns your keyboard and mouse<br>into a virtual Xbox controller for <b>xCloud</b> and <b>Game Pass</b> cloud games.</p>
 
-[**Download**](https://github.com/Akshat96af/cloudpad/releases/latest) · [Install](#install-in-60-seconds) · [Controls](#default-controls) · [FAQ](#faq) · [Report a bug](https://github.com/Akshat96af/cloudpad/issues)
+<p>
+  <a href="https://github.com/Akshat96af/cloudpad/releases/latest"><img src="https://img.shields.io/github/v/release/Akshat96af/cloudpad?style=for-the-badge&label=download&color=22c3a6" alt="Download latest release"></a>
+  <a href="https://github.com/Akshat96af/cloudpad/stargazers"><img src="https://img.shields.io/github/stars/Akshat96af/cloudpad?style=for-the-badge&color=ffc400" alt="GitHub stars"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-5b8cff?style=for-the-badge" alt="MIT license"></a>
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Chrome-116%2B-4285F4?style=flat-square&logo=googlechrome&logoColor=white" alt="Chrome 116+">
+  <img src="https://img.shields.io/badge/Edge-116%2B-0078D7?style=flat-square&logo=microsoftedge&logoColor=white" alt="Edge 116+">
+  <img src="https://img.shields.io/badge/Manifest-V3-34A853?style=flat-square" alt="Manifest V3">
+  <img src="https://img.shields.io/badge/data%20collected-none-2ea44f?style=flat-square" alt="No data collected">
+  <img src="https://img.shields.io/badge/dependencies-0-2ea44f?style=flat-square" alt="Zero dependencies">
+</p>
+
+<p>
+  <a href="https://github.com/Akshat96af/cloudpad/releases/latest"><b>Download</b></a> &nbsp;·&nbsp;
+  <a href="#install-in-60-seconds">Install</a> &nbsp;·&nbsp;
+  <a href="#default-controls">Controls</a> &nbsp;·&nbsp;
+  <a href="#faq">FAQ</a> &nbsp;·&nbsp;
+  <a href="https://github.com/Akshat96af/cloudpad/issues">Report a bug</a>
+</p>
+
+<br>
+
+<img src="docs/screenshots/tester.png" alt="CloudPad controller tester: W, A, Space and left click turned into left stick, A button and right trigger" width="100%">
+
+<sub>The built-in tester: <kbd>W</kbd> + <kbd>A</kbd> move the left stick, <kbd>Space</kbd> presses A, left click pulls the right trigger.</sub>
 
 </div>
 
----
+<br>
 
 ## Why I made this
 
@@ -37,20 +56,65 @@ like you would any PC game. There's nothing to install outside your browser, and
 > play with it, please [tell me how it went](https://github.com/Akshat96af/cloudpad/issues),
 > good or bad. That's the most helpful thing you can do right now.
 
-## What it does
+## Features
 
-| | |
-|---|---|
-| **Mouse aim that feels right** | Sensitivity, vertical ratio, invert Y, response curve, dead-zone compensation, smoothing and raw (unaccelerated) input |
-| **Bind anything to anything** | Any key (except Esc), 5 mouse buttons and the scroll wheel. Up to 4 inputs per button. Works on AZERTY and QWERTZ too |
-| **The whole controller** | A/B/X/Y, bumpers, analog triggers, stick clicks, D-pad, View, Menu, Guide, plus a **Walk** key for slow movement |
-| **Ready-made presets** | Shooter, Action / Adventure, Racing and Classic. Make your own, then import, export and back them up |
-| **Per-game presets** | Link a preset to a game and it switches on by itself when you launch that game |
-| **In-game overlay** | Cheat sheet of your controls, live sensitivity tuning and an optional input display, even in fullscreen |
-| **Keyboard lock** | In fullscreen, Ctrl+W goes to the game instead of closing your tab |
-| **Keep your real controller** | Use a controller and keyboard together (rumble still works), or hide the real one |
-| **Test without Game Pass** | A built-in tester shows exactly what a game would receive, so no subscription is needed |
-| **Your language** | English, Spanish, Brazilian Portuguese; light and dark themes |
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h4>Mouse aim that feels right</h4>
+      Sensitivity, vertical ratio, invert Y, response curve, anti-deadzone, smoothing and raw (unaccelerated) input.
+    </td>
+    <td width="33%" valign="top">
+      <h4>Bind anything to anything</h4>
+      Any key except Esc, 5 mouse buttons and the scroll wheel. Up to 4 inputs per button. AZERTY and QWERTZ work too.
+    </td>
+    <td width="33%" valign="top">
+      <h4>The whole controller</h4>
+      A/B/X/Y, bumpers, analog triggers, stick clicks, D-pad, View, Menu, Guide, plus a Walk key for slow movement.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h4>Ready-made presets</h4>
+      Shooter, Action / Adventure, Racing and Classic. Make your own, then import, export and back them up.
+    </td>
+    <td valign="top">
+      <h4>Per-game presets</h4>
+      Link a preset to a game and it switches on by itself when you launch that game.
+    </td>
+    <td valign="top">
+      <h4>In-game overlay</h4>
+      A cheat sheet of your controls, live sensitivity tuning and an optional input display, even in fullscreen.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h4>Keyboard lock</h4>
+      In fullscreen, Ctrl+W and other shortcuts go to the game instead of closing your tab.
+    </td>
+    <td valign="top">
+      <h4>Keep your real controller</h4>
+      Use a controller and keyboard together (rumble still works), or hide the real one.
+    </td>
+    <td valign="top">
+      <h4>Private by design</h4>
+      No network requests, no analytics, no account. English, Spanish and Brazilian Portuguese, with light and dark themes.
+    </td>
+  </tr>
+</table>
+
+## Screenshots
+
+<table>
+  <tr>
+    <td width="50%" align="center"><img src="docs/screenshots/popup-controls.png" alt="CloudPad binding editor showing WASD on the left stick" width="360"></td>
+    <td width="50%" align="center"><img src="docs/screenshots/popup-mouse.png" alt="CloudPad mouse settings with sensitivity, response curve and anti-deadzone" width="360"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Rebind any button</b><br><sub>Click +, press a key or mouse button, done.</sub></td>
+    <td align="center"><b>Tune your aim</b><br><sub>Sensitivity, curve and anti-deadzone with a live graph.</sub></td>
+  </tr>
+</table>
 
 ## How it works
 
@@ -74,10 +138,16 @@ CloudPad isn't on the Chrome Web Store yet, so you load it yourself. It's easy:
 1. **[Download the latest release](https://github.com/Akshat96af/cloudpad/releases/latest)** (`cloudpad-v*.zip`) and unzip it.
 2. Open `chrome://extensions` (Edge: `edge://extensions`) and switch on **Developer mode** (top right).
 3. Click **Load unpacked** and pick the unzipped folder (the one with `manifest.json`).
-4. Pin the CloudPad icon to the toolbar. Done!
+4. Pin the CloudPad icon to the toolbar. A welcome page opens to walk you through the rest.
 
 Works in **Google Chrome, Microsoft Edge, Brave, Opera, Vivaldi** and other Chromium
 browsers, version 116 or newer.
+
+<details>
+<summary><b>See the welcome page</b></summary>
+<br>
+<img src="docs/screenshots/welcome.png" alt="CloudPad welcome page with setup steps and shortcuts" width="100%">
+</details>
 
 ## Quick start
 
@@ -120,15 +190,15 @@ Don't like it? Click the CloudPad icon and rebind anything.
 ## Try it without a subscription
 
 No Game Pass Ultimate? You can still see it working. Open the editor →
-**⋮** menu → **Tester**, click the capture area and press some keys. You'll see
-the sticks, buttons and triggers a game would receive, driven by the same code
-that runs on xbox.com.
+**⋮** menu → **Tester**, click the controller and press some keys. You'll see
+the sticks, buttons and triggers a game would receive (like the screenshot at the
+top), driven by the same code that runs on xbox.com.
 
 ## FAQ
 
 <details>
 <summary><b>Can you play Xbox Cloud Gaming with a keyboard and mouse?</b></summary>
-
+<br>
 A few xCloud games support keyboard and mouse natively, but most only accept a
 controller. CloudPad makes your keyboard and mouse look like an Xbox controller,
 so you can play the rest of the library too.
@@ -136,48 +206,48 @@ so you can play the rest of the library too.
 
 <details>
 <summary><b>Is CloudPad free?</b></summary>
-
+<br>
 Yes. It's free and open source under the MIT license. There's no paid tier, no
 account and no ads.
 </details>
 
 <details>
 <summary><b>Is it safe? Can it get my account banned?</b></summary>
-
+<br>
 CloudPad only uses the browser's standard Gamepad API, the same API a real USB
 controller goes through. It doesn't modify the game, the stream or Xbox's servers.
-It makes no network requests, collects no data and only runs on `xbox.com`.
+It makes no network requests, collects no data and only runs on <code>xbox.com</code>.
 You can read every line of code in this repo. As with any third-party tool,
 I can't speak for Microsoft's policies, so use it at your own discretion.
 </details>
 
 <details>
 <summary><b>Will it work with Fortnite, Halo, Forza or other Game Pass games?</b></summary>
-
+<br>
 It should work with any game on xCloud that supports a controller, because the game
 only sees a standard Xbox pad. Real-world reports are still coming in, so if you've tried
-a specific game, please [share how it went](https://github.com/Akshat96af/cloudpad/issues).
+a specific game, please <a href="https://github.com/Akshat96af/cloudpad/issues">share how it went</a>.
 </details>
 
 <details>
 <summary><b>Does it work in Edge, Brave or Opera? What about Firefox or Safari?</b></summary>
-
+<br>
 Any Chromium browser (Chrome, Edge, Brave, Opera, Vivaldi) version 116+ works.
 Firefox and Safari aren't supported yet.
 </details>
 
 <details>
 <summary><b>The mouse feels laggy or too sensitive. What should I do?</b></summary>
-
-Hold <kbd>\\</kbd> in game and use the arrow keys to adjust sensitivity live. In the
-editor you can also try **raw input**, turn **smoothing** down and adjust the
-**response curve** and **dead-zone compensation**. Many games add their own
-dead zone, and compensating for it makes small movements feel much snappier.
+<br>
+Hold <kbd>\</kbd> in game and use the arrow keys to adjust sensitivity live. In the
+editor you can also try <b>raw input</b>, turn <b>smoothing</b> down and adjust the
+<b>response curve</b> and <b>anti-deadzone</b>. Many games add their own dead zone,
+and compensating for it makes small movements feel much snappier.
 </details>
 
 <details>
 <summary><b>Why can't I bind Esc?</b></summary>
-
+<br>
 Browsers reserve Esc for releasing the mouse and leaving fullscreen. Extensions
 can't override that.
 </details>
@@ -209,7 +279,7 @@ Bug reports, game test results, presets and translations are all welcome.
   file, make the same change in `page-world.js`.
 
 <details>
-<summary>Project structure</summary>
+<summary><b>Project structure</b></summary>
 
 ```
 manifest.json
@@ -222,24 +292,32 @@ pages/                 tester and welcome pages
 lib/                   helpers for the extension pages
 _locales/              en, es, pt_BR
 icons/
+docs/                  README images
 ```
 </details>
 
-## Privacy
+## Star history
 
-- No network requests, no analytics, no accounts.
-- Your presets and settings stay in your browser (`chrome.storage.local`).
-- It only runs on `www.xbox.com` and `play.xbox.com`.
+<a href="https://star-history.com/#Akshat96af/cloudpad&Date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=Akshat96af/cloudpad&type=Date&theme=dark">
+    <img src="https://api.star-history.com/svg?repos=Akshat96af/cloudpad&type=Date" alt="CloudPad star history chart" width="600">
+  </picture>
+</a>
 
 ---
 
 <div align="center">
 
-### If CloudPad lets you play without a controller, a star would mean a lot!
+<h3>If CloudPad lets you play without a controller, a star would mean a lot.</h3>
 
 It helps other PC and laptop players find it and keeps the project going.
 
-[MIT](LICENSE) © 2026 Akshat96af
+<a href="https://github.com/Akshat96af/cloudpad/stargazers"><img src="https://img.shields.io/github/stars/Akshat96af/cloudpad?style=for-the-badge&label=Star%20CloudPad&color=ffc400" alt="Star CloudPad on GitHub"></a>
+
+<br><br>
+
+[MIT](LICENSE) © 2026 Akshat96af &nbsp;·&nbsp; <a href="#readme">Back to top</a>
 
 <sub>CloudPad is an independent project and is not affiliated with or endorsed by Microsoft. Xbox, Xbox Cloud Gaming and Game Pass are trademarks of Microsoft.</sub>
 

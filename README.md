@@ -296,15 +296,6 @@ docs/                  README images
 ```
 </details>
 
-## Star history
-
-<a href="https://star-history.com/#Akshat96af/cloudpad&Date">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=Akshat96af/cloudpad&type=Date&theme=dark">
-    <img src="https://api.star-history.com/svg?repos=Akshat96af/cloudpad&type=Date" alt="CloudPad star history chart" width="600">
-  </picture>
-</a>
-
 ---
 
 <div align="center">

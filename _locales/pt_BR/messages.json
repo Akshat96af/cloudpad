@@ -1,0 +1,1067 @@
+{
+  "extension_name": {
+    "message": "CloudPad: teclado e mouse para jogos na nuvem"
+  },
+  "extension_short_name": {
+    "message": "CloudPad"
+  },
+  "extension_description": {
+    "message": "Jogue Xbox Cloud Gaming com teclado e mouse. Perfis, troca automática por jogo, mira precisa e testador de controle offline."
+  },
+  "action_title": {
+    "message": "CloudPad: controles de teclado e mouse"
+  },
+  "command_toggle": {
+    "message": "Ativar ou desativar o CloudPad"
+  },
+  "command_next": {
+    "message": "Próximo perfil"
+  },
+  "command_prev": {
+    "message": "Perfil anterior"
+  },
+  "command_cheatsheet": {
+    "message": "Mostrar ou ocultar a lista de controles"
+  },
+  "cancel": {
+    "message": "Cancelar"
+  },
+  "close": {
+    "message": "Fechar"
+  },
+  "save": {
+    "message": "Salvar"
+  },
+  "create": {
+    "message": "Criar"
+  },
+  "delete": {
+    "message": "Excluir"
+  },
+  "change": {
+    "message": "Alterar"
+  },
+  "undo": {
+    "message": "Desfazer"
+  },
+  "master_toggle": {
+    "message": "Ativar ou desativar o CloudPad"
+  },
+  "header_on": {
+    "message": "Ativado: teclado e mouse ativos"
+  },
+  "header_off": {
+    "message": "Desativado: os controles vão para a página"
+  },
+  "menu_more": {
+    "message": "Mais opções"
+  },
+  "menu_tester": {
+    "message": "Testador de controle"
+  },
+  "menu_welcome": {
+    "message": "Primeiros passos"
+  },
+  "menu_shortcuts": {
+    "message": "Atalhos de teclado"
+  },
+  "menu_go_xcloud": {
+    "message": "Ir para o Xbox Cloud Gaming"
+  },
+  "menu_open_tab": {
+    "message": "Abrir em uma aba"
+  },
+  "status_checking": {
+    "message": "Verificando esta aba…"
+  },
+  "status_no_xcloud_title": {
+    "message": "Abra o Xbox Cloud Gaming para jogar"
+  },
+  "status_no_xcloud_detail": {
+    "message": "O CloudPad funciona em xbox.com/play."
+  },
+  "status_go_xcloud": {
+    "message": "Abrir"
+  },
+  "status_reload_title": {
+    "message": "Recarregue a aba do Xbox"
+  },
+  "status_reload_detail": {
+    "message": "O CloudPad foi instalado ou atualizado depois que esta página foi aberta."
+  },
+  "status_reload_button": {
+    "message": "Recarregar"
+  },
+  "status_off_title": {
+    "message": "O CloudPad está desativado"
+  },
+  "status_off_detail": {
+    "message": "Ative com o botão acima."
+  },
+  "status_store_title": {
+    "message": "Você está no xbox.com, não no Cloud Gaming"
+  },
+  "status_playing": {
+    "message": "Jogando $1"
+  },
+  "status_streaming": {
+    "message": "Transmissão do jogo ativa"
+  },
+  "status_ready": {
+    "message": "Pronto"
+  },
+  "status_ready_detail": {
+    "message": "Inicie um jogo e o CloudPad se conecta automaticamente."
+  },
+  "chip_controller_connected": {
+    "message": "Controle conectado"
+  },
+  "chip_controller_waiting": {
+    "message": "Aguardando o jogo"
+  },
+  "chip_mouse_captured": {
+    "message": "Mouse capturado"
+  },
+  "chip_mouse_click": {
+    "message": "Clique no jogo para mirar"
+  },
+  "chip_mouse_unused": {
+    "message": "Mouse não usado"
+  },
+  "preset_select": {
+    "message": "Perfil ativo"
+  },
+  "preset_prev": {
+    "message": "Perfil anterior"
+  },
+  "preset_next": {
+    "message": "Próximo perfil"
+  },
+  "preset_actions": {
+    "message": "Ações do perfil"
+  },
+  "preset_new": {
+    "message": "Novo perfil…"
+  },
+  "preset_duplicate": {
+    "message": "Duplicar…"
+  },
+  "preset_rename": {
+    "message": "Renomear…"
+  },
+  "preset_export": {
+    "message": "Exportar para arquivo"
+  },
+  "preset_import": {
+    "message": "Importar de arquivo…"
+  },
+  "preset_restore": {
+    "message": "Restaurar padrões"
+  },
+  "preset_delete": {
+    "message": "Excluir…"
+  },
+  "preset_name": {
+    "message": "Nome do perfil"
+  },
+  "preset_template": {
+    "message": "Baseado em"
+  },
+  "preset_new_title": {
+    "message": "Novo perfil"
+  },
+  "preset_new_default": {
+    "message": "Meu perfil"
+  },
+  "template_blank": {
+    "message": "Vazio (sem mapeamentos)"
+  },
+  "template_current": {
+    "message": "Cópia de “$1”"
+  },
+  "preset_duplicate_title": {
+    "message": "Duplicar perfil"
+  },
+  "preset_duplicate_button": {
+    "message": "Duplicar"
+  },
+  "preset_copy_of": {
+    "message": "Cópia de $1"
+  },
+  "preset_rename_title": {
+    "message": "Renomear perfil"
+  },
+  "preset_delete_title": {
+    "message": "Excluir “$1”?"
+  },
+  "preset_delete_body": {
+    "message": "Os mapeamentos e vínculos com jogos serão removidos. Você pode desfazer logo em seguida."
+  },
+  "preset_restore_title": {
+    "message": "Restaurar padrões?"
+  },
+  "preset_restore_body": {
+    "message": "Todos os mapeamentos e ajustes do mouse voltam ao perfil predefinido “$1”."
+  },
+  "preset_restore_button": {
+    "message": "Restaurar"
+  },
+  "preset_limit_reached": {
+    "message": "Você atingiu o limite de perfis. Exclua um perfil primeiro."
+  },
+  "preset_name_shooter": {
+    "message": "Tiro (FPS / TPS)"
+  },
+  "preset_name_action": {
+    "message": "Ação / Aventura"
+  },
+  "preset_name_racing": {
+    "message": "Corrida"
+  },
+  "preset_name_classic": {
+    "message": "Clássico (setas)"
+  },
+  "game_playing": {
+    "message": "Jogando agora"
+  },
+  "game_autoload": {
+    "message": "Carregar “$1” automaticamente neste jogo"
+  },
+  "game_linked_here": {
+    "message": "“$1” é carregado automaticamente neste jogo."
+  },
+  "game_linked_other": {
+    "message": "Vinculado a “$1”. Ative para vinculá-lo a este perfil."
+  },
+  "game_not_linked": {
+    "message": "Ative para carregar “$1” sempre que jogar este jogo."
+  },
+  "game_autoswitch_off": {
+    "message": "O carregamento automático está desativado nas Configurações."
+  },
+  "game_autoswitch_paused": {
+    "message": "O carregamento automático está pausado nas Configurações."
+  },
+  "link_move_title": {
+    "message": "Mover o vínculo para este perfil?"
+  },
+  "link_move_body": {
+    "message": "$1 já está vinculado a “$2”."
+  },
+  "link_move_confirm": {
+    "message": "Mover vínculo"
+  },
+  "link_remove": {
+    "message": "Remover vínculo"
+  },
+  "link_recent": {
+    "message": "Vincular um jogo recente a “$1”…"
+  },
+  "links_none": {
+    "message": "Nenhum jogo vinculado ainda."
+  },
+  "links_recent_none": {
+    "message": "Os jogos que você jogar aparecem aqui para você vincular."
+  },
+  "tab_controls": {
+    "message": "Controles"
+  },
+  "tab_mouse": {
+    "message": "Mouse e teclas"
+  },
+  "tab_settings": {
+    "message": "Configurações"
+  },
+  "summary_mouse_on": {
+    "message": "O mouse move o $1 · sensibilidade $2"
+  },
+  "summary_mouse_off": {
+    "message": "Mira com mouse desativada neste perfil"
+  },
+  "summary_tune": {
+    "message": "Ajustar"
+  },
+  "group_leftStick": {
+    "message": "Analógico esquerdo"
+  },
+  "group_rightStick": {
+    "message": "Analógico direito"
+  },
+  "group_face": {
+    "message": "Botões"
+  },
+  "group_shoulders": {
+    "message": "Bumpers e gatilhos"
+  },
+  "group_dpad": {
+    "message": "Direcional"
+  },
+  "group_system": {
+    "message": "Sistema"
+  },
+  "bind_none": {
+    "message": "Não mapeado"
+  },
+  "bind_add": {
+    "message": "Adicionar mapeamento"
+  },
+  "bind_add_for": {
+    "message": "Adicionar mapeamento para $1"
+  },
+  "bind_full": {
+    "message": "Até 4 mapeamentos por botão"
+  },
+  "bind_remove": {
+    "message": "Remover $1"
+  },
+  "target_A": {
+    "message": "A"
+  },
+  "target_B": {
+    "message": "B"
+  },
+  "target_X": {
+    "message": "X"
+  },
+  "target_Y": {
+    "message": "Y"
+  },
+  "target_LB": {
+    "message": "Bumper esquerdo (LB)"
+  },
+  "target_RB": {
+    "message": "Bumper direito (RB)"
+  },
+  "target_LT": {
+    "message": "Gatilho esquerdo (LT)"
+  },
+  "target_RT": {
+    "message": "Gatilho direito (RT)"
+  },
+  "target_VIEW": {
+    "message": "Exibir"
+  },
+  "target_MENU": {
+    "message": "Menu"
+  },
+  "target_GUIDE": {
+    "message": "Botão Xbox"
+  },
+  "target_LS": {
+    "message": "Clique do analógico esquerdo"
+  },
+  "target_RS": {
+    "message": "Clique do analógico direito"
+  },
+  "target_DPAD_UP": {
+    "message": "Direcional para cima"
+  },
+  "target_DPAD_DOWN": {
+    "message": "Direcional para baixo"
+  },
+  "target_DPAD_LEFT": {
+    "message": "Direcional para a esquerda"
+  },
+  "target_DPAD_RIGHT": {
+    "message": "Direcional para a direita"
+  },
+  "target_LS_UP": {
+    "message": "Analógico esquerdo para cima"
+  },
+  "target_LS_DOWN": {
+    "message": "Analógico esquerdo para baixo"
+  },
+  "target_LS_LEFT": {
+    "message": "Analógico esquerdo para a esquerda"
+  },
+  "target_LS_RIGHT": {
+    "message": "Analógico esquerdo para a direita"
+  },
+  "target_RS_UP": {
+    "message": "Analógico direito para cima"
+  },
+  "target_RS_DOWN": {
+    "message": "Analógico direito para baixo"
+  },
+  "target_RS_LEFT": {
+    "message": "Analógico direito para a esquerda"
+  },
+  "target_RS_RIGHT": {
+    "message": "Analógico direito para a direita"
+  },
+  "target_LS_WALK": {
+    "message": "Andar (segure para ir mais devagar)"
+  },
+  "rec_title": {
+    "message": "Mapear: $1"
+  },
+  "rec_hotkey_title": {
+    "message": "Atalho: $1"
+  },
+  "rec_prompt": {
+    "message": "Pressione uma tecla, clique ou role a roda aqui"
+  },
+  "rec_prompt_keys": {
+    "message": "Pressione uma tecla"
+  },
+  "rec_esc": {
+    "message": "Esc cancela"
+  },
+  "rec_conflict": {
+    "message": "“$1” já é usado para: $2."
+  },
+  "rec_move": {
+    "message": "Mover para cá"
+  },
+  "rec_both": {
+    "message": "Usar nos dois"
+  },
+  "rec_again": {
+    "message": "Escolher outra"
+  },
+  "rec_hotkey_taken": {
+    "message": "“$1” já é usado pelo outro atalho."
+  },
+  "rec_hotkey_conflict": {
+    "message": "“$1” está mapeado em: $2. No jogo, vai funcionar só como este atalho."
+  },
+  "rec_use_anyway": {
+    "message": "Usar mesmo assim"
+  },
+  "validation_escape_not_allowed": {
+    "message": "Esc não pode ser mapeado: ele sempre libera o mouse."
+  },
+  "validation_invalid_input": {
+    "message": "Esta entrada não pode ser usada."
+  },
+  "validation_reserved_hotkey": {
+    "message": "“$1” é um atalho usado no jogo. Altere-o primeiro nas Configurações."
+  },
+  "validation_name_required": {
+    "message": "Digite um nome."
+  },
+  "validation_name_too_long": {
+    "message": "Use até 60 caracteres."
+  },
+  "validation_name_invalid_chars": {
+    "message": "Remova < e > do nome."
+  },
+  "validation_name_not_unique": {
+    "message": "Já existe outro perfil com este nome."
+  },
+  "mouse_card": {
+    "message": "Mouse"
+  },
+  "mouse_moves": {
+    "message": "Analógico do mouse"
+  },
+  "stick_right_short": {
+    "message": "Direito"
+  },
+  "stick_left_short": {
+    "message": "Esquerdo"
+  },
+  "stick_right": {
+    "message": "analógico direito"
+  },
+  "stick_left": {
+    "message": "analógico esquerdo"
+  },
+  "mouse_off": {
+    "message": "Nenhum"
+  },
+  "mouse_sensitivity": {
+    "message": "Sensibilidade"
+  },
+  "curve_label": {
+    "message": "Como a velocidade do mouse se converte em posição do analógico"
+  },
+  "curve_slow": {
+    "message": "mouse lento"
+  },
+  "curve_fast": {
+    "message": "mouse rápido"
+  },
+  "mouse_y_ratio": {
+    "message": "Sensibilidade vertical"
+  },
+  "mouse_y_ratio_hint": {
+    "message": "Em relação à horizontal. Abaixo de 1, a mira para cima/baixo fica mais suave."
+  },
+  "mouse_anti_deadzone": {
+    "message": "Compensação de zona morta"
+  },
+  "mouse_anti_deadzone_hint": {
+    "message": "Pula a zona morta do analógico do jogo para que até movimentos pequenos girem a câmera."
+  },
+  "mouse_curve": {
+    "message": "Curva de resposta"
+  },
+  "mouse_curve_hint": {
+    "message": "Acima de 1: mais precisão em movimentos pequenos. Abaixo de 1: resposta mais rápida."
+  },
+  "mouse_smoothing": {
+    "message": "Suavização"
+  },
+  "mouse_smoothing_hint": {
+    "message": "Mais alto: mais suave. Mais baixo: mais direto."
+  },
+  "mouse_invert_y": {
+    "message": "Inverter eixo vertical"
+  },
+  "mouse_raw": {
+    "message": "Entrada bruta do mouse"
+  },
+  "mouse_raw_hint": {
+    "message": "Ignora a aceleração do ponteiro do Windows para uma mira consistente."
+  },
+  "keyboard_card": {
+    "message": "Teclado"
+  },
+  "kb_walk": {
+    "message": "Velocidade ao andar"
+  },
+  "kb_walk_hint": {
+    "message": "Força do analógico esquerdo enquanto você segura a tecla de andar."
+  },
+  "kb_socd": {
+    "message": "Teclas opostas"
+  },
+  "kb_socd_hint": {
+    "message": "Quando você segura esquerda e direita (ou cima e baixo) ao mesmo tempo."
+  },
+  "kb_socd_last": {
+    "message": "Vale a última"
+  },
+  "kb_socd_neutral": {
+    "message": "Uma anula a outra"
+  },
+  "tips_title": {
+    "message": "Dicas"
+  },
+  "tip_ingame_deadzone": {
+    "message": "Nas configurações do jogo, diminua a zona morta do analógico e aumente a sensibilidade da câmera."
+  },
+  "tip_ingame_adjust": {
+    "message": "Durante o jogo, segure $1 e use as setas para ajustar a sensibilidade (↑↓ ±1, ←→ ±10)."
+  },
+  "tip_tester": {
+    "message": "Use o testador de controle para conferir seus mapeamentos sem abrir um jogo."
+  },
+  "settings_overlay": {
+    "message": "Sobreposição no jogo"
+  },
+  "set_toasts": {
+    "message": "Mostrar notificações"
+  },
+  "set_mouse_hint": {
+    "message": "Mostrar dica “clique para capturar o mouse”"
+  },
+  "set_display": {
+    "message": "Exibição de entradas"
+  },
+  "set_display_hint": {
+    "message": "Mostra os analógicos e os botões pressionados na tela enquanto você joga."
+  },
+  "set_display_corner": {
+    "message": "Posição da exibição de entradas"
+  },
+  "set_display_preset": {
+    "message": "Exibição de entradas para “$1”"
+  },
+  "display_global": {
+    "message": "Usar configuração global"
+  },
+  "display_none": {
+    "message": "Desativado"
+  },
+  "display_joystick": {
+    "message": "Apenas analógicos"
+  },
+  "display_pressed": {
+    "message": "Apenas botões"
+  },
+  "display_both": {
+    "message": "Analógicos e botões"
+  },
+  "corner_bl": {
+    "message": "Embaixo à esquerda"
+  },
+  "corner_br": {
+    "message": "Embaixo à direita"
+  },
+  "settings_games": {
+    "message": "Perfis por jogo"
+  },
+  "set_autoswitch": {
+    "message": "Carregar perfis vinculados automaticamente"
+  },
+  "set_autoswitch_hint": {
+    "message": "Muda para o perfil vinculado ao jogo quando você o abre."
+  },
+  "set_autoswitch_pause": {
+    "message": "Pausar carregamento automático"
+  },
+  "set_autoswitch_pause_hint": {
+    "message": "Mantém o perfil atual. Desliga sozinho quando você troca de perfil."
+  },
+  "settings_controller": {
+    "message": "Controle"
+  },
+  "set_controller_mode": {
+    "message": "Controle físico"
+  },
+  "set_controller_mode_hint": {
+    "message": "O que acontece com um controle conectado enquanto o CloudPad está ativado."
+  },
+  "controller_merge": {
+    "message": "Combinar com teclado e mouse"
+  },
+  "controller_virtual": {
+    "message": "Ocultar"
+  },
+  "set_keyboard_lock": {
+    "message": "Capturar atalhos do navegador em tela cheia"
+  },
+  "set_keyboard_lock_hint": {
+    "message": "Teclas como Ctrl+W vão para o jogo, não para o navegador. Segure Esc para sair da tela cheia."
+  },
+  "settings_shortcuts": {
+    "message": "Atalhos"
+  },
+  "hotkey_cheatsheet": {
+    "message": "Lista de controles (segurar)"
+  },
+  "hotkey_cheatsheet_hint": {
+    "message": "Segure para ver todos os controles durante o jogo."
+  },
+  "hotkey_sensitivity": {
+    "message": "Ajustar sensibilidade (segurar)"
+  },
+  "hotkey_sensitivity_hint": {
+    "message": "Segure e use as setas no jogo."
+  },
+  "hotkey_none": {
+    "message": "Nenhum"
+  },
+  "hotkey_clear": {
+    "message": "Remover atalho"
+  },
+  "shortcut_not_set": {
+    "message": "Não definido"
+  },
+  "shortcuts_change": {
+    "message": "Alterar atalhos do navegador"
+  },
+  "settings_language": {
+    "message": "Idioma e aparência"
+  },
+  "set_language": {
+    "message": "Idioma"
+  },
+  "lang_auto": {
+    "message": "Igual ao navegador"
+  },
+  "set_translate_keys": {
+    "message": "Traduzir nomes das teclas"
+  },
+  "set_layout_labels": {
+    "message": "Mostrar teclas como no meu teclado"
+  },
+  "set_layout_labels_hint": {
+    "message": "Usa o layout do seu teclado (por exemplo, AZERTY) nos nomes das teclas."
+  },
+  "set_theme": {
+    "message": "Tema"
+  },
+  "theme_auto": {
+    "message": "Igual ao navegador"
+  },
+  "theme_dark": {
+    "message": "Escuro"
+  },
+  "theme_light": {
+    "message": "Claro"
+  },
+  "settings_backup": {
+    "message": "Backup"
+  },
+  "backup_desc": {
+    "message": "Salve todos os perfis e configurações em um arquivo ou restaure-os."
+  },
+  "backup_export": {
+    "message": "Exportar tudo"
+  },
+  "backup_import": {
+    "message": "Importar arquivo"
+  },
+  "backup_reset": {
+    "message": "Redefinir tudo"
+  },
+  "reset_title": {
+    "message": "Redefinir o CloudPad?"
+  },
+  "reset_body": {
+    "message": "Todos os perfis, vínculos com jogos e configurações serão substituídos pelos padrões. Exporte um backup antes se quiser mantê-los."
+  },
+  "reset_confirm": {
+    "message": "Redefinir"
+  },
+  "settings_about": {
+    "message": "Sobre"
+  },
+  "about_version": {
+    "message": "CloudPad versão $1"
+  },
+  "about_privacy": {
+    "message": "O CloudPad funciona totalmente no seu dispositivo. Não tem servidores, contas nem rastreamento."
+  },
+  "import_title": {
+    "message": "Importar um perfil ou backup"
+  },
+  "import_desc": {
+    "message": "Escolha um arquivo exportado do CloudPad."
+  },
+  "import_drop": {
+    "message": "Solte um arquivo .json aqui"
+  },
+  "import_choose": {
+    "message": "Escolher arquivo"
+  },
+  "import_error_invalid": {
+    "message": "Este não é um arquivo válido do CloudPad."
+  },
+  "import_error_newer": {
+    "message": "Este arquivo é de uma versão mais nova do CloudPad. Atualize a extensão primeiro."
+  },
+  "import_error_unknown_format": {
+    "message": "Este arquivo não é um perfil nem um backup do CloudPad."
+  },
+  "import_backup_title": {
+    "message": "Restaurar este backup?"
+  },
+  "import_backup_body": {
+    "message": "Seus perfis, vínculos com jogos e configurações serão substituídos ($1 perfis no arquivo)."
+  },
+  "import_backup_confirm": {
+    "message": "Restaurar"
+  },
+  "snack_saved": {
+    "message": "Salvo"
+  },
+  "snack_undone": {
+    "message": "Alteração desfeita"
+  },
+  "snack_deleted": {
+    "message": "“$1” excluído"
+  },
+  "snack_exported": {
+    "message": "“$1” exportado"
+  },
+  "snack_backup_exported": {
+    "message": "Backup exportado"
+  },
+  "snack_imported": {
+    "message": "“$1” importado"
+  },
+  "snack_backup_restored": {
+    "message": "Backup restaurado"
+  },
+  "snack_linked": {
+    "message": "$1 vinculado"
+  },
+  "snack_reset": {
+    "message": "O CloudPad foi redefinido"
+  },
+  "error_storage": {
+    "message": "Não foi possível salvar. Tente novamente."
+  },
+  "toast_enabled": {
+    "message": "CloudPad ativado · $1"
+  },
+  "toast_disabled": {
+    "message": "CloudPad desativado: teclado e mouse vão para a página"
+  },
+  "toast_preset_activated": {
+    "message": "Perfil “$1” ativado"
+  },
+  "toast_preset_autoloaded": {
+    "message": "“$1” carregado para $2"
+  },
+  "toast_mouse_captured": {
+    "message": "Mouse capturado · pressione Esc para liberar"
+  },
+  "toast_mouse_captured_hold": {
+    "message": "Mouse capturado · segure Esc para liberar"
+  },
+  "toast_mouse_released": {
+    "message": "Mouse liberado · clique no jogo para mirar de novo"
+  },
+  "toast_lock_denied": {
+    "message": "A captura do mouse está bloqueada neste site. Permita “Bloqueio do ponteiro” nas configurações do site (ícone à esquerda da barra de endereço)."
+  },
+  "toast_lock_cooldown": {
+    "message": "Aguarde um momento e clique no jogo de novo."
+  },
+  "toast_lock_other": {
+    "message": "Não foi possível capturar o mouse. Clique no jogo de novo."
+  },
+  "toast_sensitivity_unavailable": {
+    "message": "Este perfil não usa o mouse em nenhum analógico."
+  },
+  "toast_sensitivity_saved": {
+    "message": "Sensibilidade do mouse salva: $1"
+  },
+  "toast_betterxcloud": {
+    "message": "O recurso de mouse e teclado do Better xCloud está ativado. Desative-o para evitar comandos duplicados com o CloudPad."
+  },
+  "hint_click_to_capture": {
+    "message": "Clique no jogo para jogar com o mouse"
+  },
+  "sens_title": {
+    "message": "Sensibilidade do mouse"
+  },
+  "sens_hint": {
+    "message": "↑↓ ±1 · ←→ ±10 · solte $1 para salvar"
+  },
+  "sheet_title": {
+    "message": "Controles"
+  },
+  "sheet_hold_hint": {
+    "message": "Solte $1 para ocultar"
+  },
+  "sheet_pinned_hint": {
+    "message": "Use o atalho da lista de novo para ocultá-la"
+  },
+  "sheet_mouse_moves": {
+    "message": "Mouse"
+  },
+  "sheet_no_bindings": {
+    "message": "Este perfil ainda não tem mapeamentos."
+  },
+  "notice_reload_title": {
+    "message": "O CloudPad foi atualizado ou desativado"
+  },
+  "notice_reload_body": {
+    "message": "Recarregue esta página para continuar jogando com teclado e mouse."
+  },
+  "notice_reload_button": {
+    "message": "Recarregar página"
+  },
+  "notice_dismiss": {
+    "message": "Dispensar"
+  },
+  "notice_not_detected_title": {
+    "message": "O jogo ainda não detectou o controle"
+  },
+  "notice_not_detected_body": {
+    "message": "O jogo ainda não leu o controle virtual. Se suas teclas não funcionarem, recarregue a página."
+  },
+  "tester_title": {
+    "message": "Testador de controle"
+  },
+  "tester_subtitle": {
+    "message": "Teste seus mapeamentos aqui. Não precisa de conta Xbox."
+  },
+  "tester_preset": {
+    "message": "Perfil ativo"
+  },
+  "tester_edit": {
+    "message": "Editar perfis"
+  },
+  "tester_off_banner": {
+    "message": "O CloudPad está desativado. O testador continua funcionando, mas os jogos só vão ver o controle quando você ativá-lo."
+  },
+  "tester_turn_on": {
+    "message": "Ativar"
+  },
+  "tester_capture": {
+    "message": "Clique no controle para capturar o mouse"
+  },
+  "tester_release": {
+    "message": "Esc libera"
+  },
+  "tester_last_input": {
+    "message": "Última entrada"
+  },
+  "tester_status": {
+    "message": "Status"
+  },
+  "tester_engine": {
+    "message": "Controle virtual"
+  },
+  "tester_engine_on": {
+    "message": "Conectado"
+  },
+  "tester_engine_off": {
+    "message": "Desconectado"
+  },
+  "tester_rate": {
+    "message": "Atualizações de estado / segundo"
+  },
+  "tester_mouse": {
+    "message": "Mouse"
+  },
+  "tester_mouse_unused": {
+    "message": "Não usado por este perfil"
+  },
+  "tester_real": {
+    "message": "Controle físico"
+  },
+  "tester_real_merge": {
+    "message": "Combinado"
+  },
+  "tester_real_hidden": {
+    "message": "Oculto"
+  },
+  "tester_axes": {
+    "message": "Analógicos"
+  },
+  "tester_buttons": {
+    "message": "Botões"
+  },
+  "tester_tuning": {
+    "message": "Ajuste rápido"
+  },
+  "tester_tuning_hint": {
+    "message": "Salvo no perfil ativo. Mova o mouse em círculos para sentir a resposta."
+  },
+  "welcome_title": {
+    "message": "Boas-vindas ao CloudPad"
+  },
+  "welcome_lead": {
+    "message": "Jogue Xbox Cloud Gaming com seu teclado e mouse. O CloudPad os transforma em um controle que o jogo entende."
+  },
+  "welcome_go": {
+    "message": "Abrir o Xbox Cloud Gaming"
+  },
+  "welcome_tester": {
+    "message": "Abrir o testador de controle"
+  },
+  "welcome_step1_title": {
+    "message": "Fixe o CloudPad"
+  },
+  "welcome_step1_body": {
+    "message": "Clique no ícone de quebra-cabeça na barra de ferramentas e fixe o CloudPad para acessar as configurações com um clique."
+  },
+  "welcome_step2_title": {
+    "message": "Inicie um jogo"
+  },
+  "welcome_step2_body": {
+    "message": "Abra xbox.com/play e inicie qualquer jogo compatível com controle. O CloudPad conecta um controle virtual automaticamente."
+  },
+  "welcome_step3_title": {
+    "message": "Clique para mirar"
+  },
+  "welcome_step3_body": {
+    "message": "Clique no jogo para capturar o mouse. Pressione Esc para liberá-lo (segure Esc em tela cheia)."
+  },
+  "welcome_step4_title": {
+    "message": "Deixe do seu jeito"
+  },
+  "welcome_step4_body": {
+    "message": "Escolha um perfil, troque qualquer tecla, ajuste o mouse e vincule perfis a jogos para que carreguem automaticamente."
+  },
+  "welcome_shortcuts": {
+    "message": "Atalhos"
+  },
+  "welcome_hold": {
+    "message": "Segure $1"
+  },
+  "welcome_hold_arrows": {
+    "message": "Segure $1 + setas"
+  },
+  "welcome_tips": {
+    "message": "Dicas para mirar melhor"
+  },
+  "welcome_tip1": {
+    "message": "Em cada jogo, diminua a zona morta do analógico e aumente a sensibilidade da câmera; depois faça o ajuste fino da sensibilidade do mouse no CloudPad."
+  },
+  "welcome_tip2": {
+    "message": "Mantenha “Entrada bruta do mouse” ativada para que a aceleração do ponteiro do Windows não altere sua mira."
+  },
+  "welcome_tip3": {
+    "message": "Se pequenos movimentos do mouse não moverem a câmera, aumente a compensação de zona morta na aba Mouse e teclas."
+  },
+  "welcome_tip4": {
+    "message": "Jogue em tela cheia: assim o CloudPad também captura atalhos do navegador como Ctrl+W, e a tecla de agachar não fecha sua aba."
+  },
+  "key_Space": {
+    "message": "Espaço"
+  },
+  "key_Enter": {
+    "message": "Enter"
+  },
+  "key_Tab": {
+    "message": "Tab"
+  },
+  "key_Backspace": {
+    "message": "Backspace"
+  },
+  "key_CapsLock": {
+    "message": "Caps Lock"
+  },
+  "key_Delete": {
+    "message": "Delete"
+  },
+  "key_Insert": {
+    "message": "Insert"
+  },
+  "key_Home": {
+    "message": "Home"
+  },
+  "key_End": {
+    "message": "End"
+  },
+  "key_PageUp": {
+    "message": "Page Up"
+  },
+  "key_PageDown": {
+    "message": "Page Down"
+  },
+  "key_ShiftLeft": {
+    "message": "Shift esq."
+  },
+  "key_ShiftRight": {
+    "message": "Shift dir."
+  },
+  "key_ControlLeft": {
+    "message": "Ctrl esq."
+  },
+  "key_ControlRight": {
+    "message": "Ctrl dir."
+  },
+  "key_AltLeft": {
+    "message": "Alt esq."
+  },
+  "key_AltRight": {
+    "message": "Alt dir."
+  },
+  "key_MouseLeft": {
+    "message": "Clique esquerdo"
+  },
+  "key_MouseRight": {
+    "message": "Clique direito"
+  },
+  "key_MouseMiddle": {
+    "message": "Clique do meio"
+  },
+  "key_MouseBack": {
+    "message": "Botão voltar"
+  },
+  "key_MouseForward": {
+    "message": "Botão avançar"
+  },
+  "key_WheelUp": {
+    "message": "Roda ↑"
+  },
+  "key_WheelDown": {
+    "message": "Roda ↓"
+  },
+  "key_WheelLeft": {
+    "message": "Roda ←"
+  },
+  "key_WheelRight": {
+    "message": "Roda →"
+  }
+}

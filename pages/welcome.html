@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Welcome to CloudPad</title>
+    <link rel="stylesheet" href="theme.css">
+    <link rel="stylesheet" href="welcome.css">
+  </head>
+  <body>
+    <main class="wrap">
+      <section class="hero">
+        <img src="../icons/icon-128.png" width="96" height="96" alt="">
+        <div>
+          <h1 data-i18n="welcome_title">Welcome to CloudPad</h1>
+          <p class="lead muted" data-i18n="welcome_lead">Play Xbox Cloud Gaming with your keyboard and mouse. CloudPad turns them into a controller the game understands.</p>
+          <div class="actions">
+            <button id="go-xcloud" class="btn primary" data-i18n="welcome_go">Open Xbox Cloud Gaming</button>
+            <button id="open-tester" class="btn" data-i18n="welcome_tester">Try the controller tester</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="steps">
+        <div class="card step"><span class="num">1</span><h2 data-i18n="welcome_step1_title">Pin CloudPad</h2><p class="muted" data-i18n="welcome_step1_body">Click the puzzle-piece icon in the toolbar and pin CloudPad, so its settings are one click away.</p></div>
+        <div class="card step"><span class="num">2</span><h2 data-i18n="welcome_step2_title">Start a game</h2><p class="muted" data-i18n="welcome_step2_body">Open xbox.com/play and launch any game that supports controllers. CloudPad connects a virtual controller automatically.</p></div>
+        <div class="card step"><span class="num">3</span><h2 data-i18n="welcome_step3_title">Click to aim</h2><p class="muted" data-i18n="welcome_step3_body">Click the game to capture the mouse. Press Esc to release it (hold Esc in fullscreen).</p></div>
+        <div class="card step"><span class="num">4</span><h2 data-i18n="welcome_step4_title">Make it yours</h2><p class="muted" data-i18n="welcome_step4_body">Pick a preset, change any key, tune the mouse, and link presets to games so they load automatically.</p></div>
+      </section>
+
+      <section class="card">
+        <h3 data-i18n="welcome_shortcuts">Shortcuts</h3>
+        <div id="shortcuts" class="shortcut-list"></div>
+        <button id="change-shortcuts" class="btn small" data-i18n="shortcuts_change">Change browser shortcuts</button>
+      </section>
+
+      <section class="card">
+        <h3 data-i18n="welcome_tips">Tips for the best aim</h3>
+        <ul class="tips">
+          <li data-i18n="welcome_tip1">In each game, lower the stick deadzone and raise the look sensitivity; then fine-tune CloudPad's mouse sensitivity.</li>
+          <li data-i18n="welcome_tip2">Keep "Raw mouse input" on so Windows pointer acceleration doesn't change your aim.</li>
+          <li data-i18n="welcome_tip3">If small mouse movements don't move the camera, raise the anti-deadzone in the Mouse tab.</li>
+          <li data-i18n="welcome_tip4">Use fullscreen: CloudPad then also captures browser shortcuts like Ctrl+W, so a crouch key can't close your tab.</li>
+        </ul>
+      </section>
+
+      <p class="small faint privacy" data-i18n="about_privacy">CloudPad works entirely on your device. It has no servers, no accounts and no tracking.</p>
+    </main>
+    <script type="module" src="welcome.js"></script>
+  </body>
+</html>

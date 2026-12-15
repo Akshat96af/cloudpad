@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CloudPad tester</title>
+    <link rel="stylesheet" href="theme.css">
+    <link rel="stylesheet" href="tester.css">
+  </head>
+  <body>
+    <header class="bar">
+      <img src="../icons/icon-32.png" width="28" height="28" alt="">
+      <div class="grow">
+        <h1 data-i18n="tester_title">Controller tester</h1>
+        <div class="small muted" data-i18n="tester_subtitle">Try your bindings here. No Xbox account needed.</div>
+      </div>
+      <label class="small muted" for="preset" data-i18n="tester_preset">Active preset</label>
+      <select id="preset" class="select"></select>
+      <a class="btn small" href="../popup/popup.html?view=tab" data-i18n="tester_edit">Edit presets</a>
+    </header>
+
+    <div id="off-banner" class="banner hidden" role="status">
+      <span data-i18n="tester_off_banner">CloudPad is turned off. The tester still works, but games won't see the controller until you turn it on.</span>
+      <button id="turn-on" class="btn small primary" data-i18n="tester_turn_on">Turn on</button>
+    </div>
+
+    <main class="layout">
+      <section class="stage">
+        <div id="capture" class="capture-area">
+          <svg id="pad" viewBox="0 0 640 400" role="img" aria-labelledby="pad-title">
+            <title id="pad-title">Virtual controller</title>
+            <defs>
+              <linearGradient id="body-grad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" style="stop-color: var(--pad-body-top)"/>
+                <stop offset="1" style="stop-color: var(--pad-body-bottom)"/>
+              </linearGradient>
+              <clipPath id="lt-clip"><rect x="140" y="8" width="80" height="38" rx="10"/></clipPath>
+              <clipPath id="rt-clip"><rect x="420" y="8" width="80" height="38" rx="10"/></clipPath>
+            </defs>
+            <g class="trigger" data-btn="6">
+              <rect class="shape" x="140" y="8" width="80" height="38" rx="10"/>
+              <rect class="fill" id="lt-fill" x="140" y="46" width="80" height="0" clip-path="url(#lt-clip)"/>
+              <text x="180" y="33">LT</text>
+            </g>
+            <g class="trigger" data-btn="7">
+              <rect class="shape" x="420" y="8" width="80" height="38" rx="10"/>
+              <rect class="fill" id="rt-fill" x="420" y="46" width="80" height="0" clip-path="url(#rt-clip)"/>
+              <text x="460" y="33">RT</text>
+            </g>
+            <g class="btn" data-btn="4"><rect class="shape" x="118" y="54" width="124" height="26" rx="13"/><text x="180" y="72">LB</text></g>
+            <g class="btn" data-btn="5"><rect class="shape" x="398" y="54" width="124" height="26" rx="13"/><text x="460" y="72">RB</text></g>
+            <path class="body" d="M160 88 C120 88 96 108 86 148 L46 298 C36 343 70 373 105 359 C136 346 164 300 200 285 L440 285 C476 300 504 346 535 359 C570 373 604 343 594 298 L554 148 C544 108 520 88 480 88 C420 78 220 78 160 88 Z"/>
+            <g class="stick" id="ls" data-btn="10">
+              <circle class="well" cx="180" cy="160" r="44"/>
+              <circle class="knob" cx="180" cy="160" r="27"/>
+              <text x="180" y="165">L</text>
+            </g>
+            <g class="stick" id="rs" data-btn="11">
+              <circle class="well" cx="390" cy="236" r="44"/>
+              <circle class="knob" cx="390" cy="236" r="27"/>
+              <text x="390" y="241">R</text>
+            </g>
+            <g class="dpad">
+              <rect class="btn-shape" data-btn="12" x="236" y="194" width="28" height="30" rx="5"/>
+              <rect class="btn-shape" data-btn="13" x="236" y="248" width="28" height="30" rx="5"/>
+              <rect class="btn-shape" data-btn="14" x="206" y="222" width="30" height="28" rx="5"/>
+              <rect class="btn-shape" data-btn="15" x="264" y="222" width="30" height="28" rx="5"/>
+              <rect class="hub" x="236" y="222" width="28" height="28"/>
+            </g>
+            <g class="face">
+              <g class="btn y" data-btn="3"><circle class="shape" cx="470" cy="124" r="18"/><text x="470" y="130">Y</text></g>
+              <g class="btn b" data-btn="1"><circle class="shape" cx="506" cy="160" r="18"/><text x="506" y="166">B</text></g>
+              <g class="btn a" data-btn="0"><circle class="shape" cx="470" cy="196" r="18"/><text x="470" y="202">A</text></g>
+              <g class="btn x" data-btn="2"><circle class="shape" cx="434" cy="160" r="18"/><text x="434" y="166">X</text></g>
+            </g>
+            <g class="btn small-btn" data-btn="8"><rect class="shape" x="262" y="144" width="28" height="18" rx="9"/></g>
+            <g class="btn small-btn" data-btn="9"><rect class="shape" x="350" y="144" width="28" height="18" rx="9"/></g>
+            <g class="btn guide" data-btn="16"><circle class="shape" cx="320" cy="116" r="20"/><circle class="ring" cx="320" cy="116" r="11"/></g>
+          </svg>
+          <div id="capture-hint" class="capture-hint">
+            <span data-i18n="tester_capture">Click the controller to capture the mouse</span>
+            <span class="faint" data-i18n="tester_release">Esc releases it</span>
+          </div>
+        </div>
+        <div class="last-input">
+          <span class="muted small" data-i18n="tester_last_input">Last input</span>
+          <span id="last-input" class="key plain">—</span>
+          <span id="last-targets" class="small muted"></span>
+        </div>
+      </section>
+
+      <aside class="panel">
+        <div class="card">
+          <h3 data-i18n="tester_status">Status</h3>
+          <div class="kv"><span data-i18n="tester_engine">Virtual controller</span><b id="st-engine">—</b></div>
+          <div class="kv"><span data-i18n="tester_rate">State updates / second</span><b id="st-rate" class="mono">0</b></div>
+          <div class="kv"><span data-i18n="tester_mouse">Mouse</span><b id="st-mouse">—</b></div>
+          <div class="kv"><span data-i18n="tester_real">Real controller</span><b id="st-real">—</b></div>
+        </div>
+        <div class="card">
+          <h3 data-i18n="tester_axes">Sticks</h3>
+          <div id="axes"></div>
+        </div>
+        <div class="card">
+          <h3 data-i18n="tester_buttons">Buttons</h3>
+          <div id="buttons" class="btn-grid"></div>
+        </div>
+        <div class="card">
+          <h3 data-i18n="tester_tuning">Quick tuning</h3>
+          <div class="row"><label class="grow" for="sens" data-i18n="mouse_sensitivity">Mouse sensitivity</label><b id="sens-value" class="mono">50</b></div>
+          <input id="sens" type="range" min="1" max="100" step="1">
+          <div class="small faint" data-i18n="tester_tuning_hint">Saved to the active preset. Move the mouse in circles to check the feel.</div>
+        </div>
+      </aside>
+    </main>
+
+    <!-- The same script the game page gets. -->
+    <script src="../content/page-world.js"></script>
+    <script type="module" src="tester.js"></script>
+  </body>
+</html>

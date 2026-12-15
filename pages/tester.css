@@ -1,0 +1,63 @@
+/* CloudPad tester page */
+
+:root { --pad-body-top: #2a3140; --pad-body-bottom: #1b202b; --pad-part: #11151d; --pad-line: #3b4558; }
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) { --pad-body-top: #ffffff; --pad-body-bottom: #e4e8f0; --pad-part: #d3d9e4; --pad-line: #b8c0cf; }
+}
+:root[data-theme="light"] { --pad-body-top: #ffffff; --pad-body-bottom: #e4e8f0; --pad-part: #d3d9e4; --pad-line: #b8c0cf; }
+
+body { min-height: 100vh; }
+.bar { display: flex; align-items: center; gap: 12px; padding: 14px 20px; border-bottom: 1px solid var(--border); background: var(--bg-elev); flex-wrap: wrap; }
+.bar h1 { margin: 0; font-size: 17px; }
+.bar img { border-radius: 8px; }
+.banner { display: flex; align-items: center; gap: 12px; justify-content: space-between; margin: 12px 20px 0; padding: 10px 14px; border-radius: var(--radius); border: 1px solid color-mix(in srgb, var(--warn) 50%, var(--border)); background: color-mix(in srgb, var(--warn) 10%, transparent); }
+
+.layout { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 18px; padding: 18px 20px 40px; max-width: 1280px; margin: 0 auto; }
+@media (max-width: 960px) { .layout { grid-template-columns: 1fr; } }
+
+.capture-area { position: relative; border-radius: 20px; border: 1px solid var(--border); background: radial-gradient(ellipse at 50% 30%, var(--bg-elev-2), var(--bg)); padding: 24px 16px 56px; cursor: crosshair; user-select: none; }
+.capture-area.locked { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft) inset; cursor: none; }
+#pad { width: 100%; height: auto; display: block; max-height: 64vh; }
+.capture-hint { position: absolute; left: 0; right: 0; bottom: 16px; display: flex; gap: 10px; justify-content: center; font-weight: 600; font-size: 13px; }
+.capture-area.locked .capture-hint { opacity: .6; }
+
+#pad .body { fill: url(#body-grad); stroke: var(--pad-line); stroke-width: 2; }
+#pad text { font: 700 14px var(--font); fill: var(--text-muted); text-anchor: middle; pointer-events: none; }
+#pad .shape, #pad .btn-shape, #pad .hub { fill: var(--pad-part); stroke: var(--pad-line); stroke-width: 1.5; transition: fill 60ms; }
+#pad .hub { stroke: none; }
+#pad .well { fill: var(--pad-part); stroke: var(--pad-line); stroke-width: 1.5; }
+#pad .knob { fill: var(--bg-elev-2); stroke: var(--pad-line); stroke-width: 2; transition: fill 60ms; }
+#pad .on .shape, #pad .btn-shape.on { fill: var(--accent); stroke: var(--accent); }
+#pad .on text { fill: #fff; }
+#pad .stick.on .knob { fill: var(--accent); }
+#pad .stick.moved .knob { stroke: var(--accent); stroke-width: 3; }
+#pad .face .a .shape { stroke: var(--btn-a); }
+#pad .face .b .shape { stroke: var(--btn-b); }
+#pad .face .x .shape { stroke: var(--btn-x); }
+#pad .face .y .shape { stroke: var(--btn-y); }
+#pad .face .a.on .shape { fill: var(--btn-a); }
+#pad .face .b.on .shape { fill: var(--btn-b); }
+#pad .face .x.on .shape { fill: var(--btn-x); }
+#pad .face .y.on .shape { fill: var(--btn-y); }
+#pad .trigger .fill { fill: var(--accent); }
+#pad .guide .ring { fill: none; stroke: var(--text-muted); stroke-width: 2.5; }
+#pad .guide.on .ring { stroke: #fff; }
+
+.last-input { display: flex; align-items: center; gap: 10px; margin-top: 12px; min-height: 30px; }
+
+.panel .card + .card { margin-top: 12px; }
+.kv { display: flex; justify-content: space-between; gap: 12px; padding: 5px 0; border-top: 1px solid var(--border); font-size: 13px; }
+.card h3 + .kv { border-top: 0; }
+.kv b.ok { color: var(--ok); }
+.kv b.warn { color: var(--warn); }
+
+.axis { display: grid; grid-template-columns: 34px 1fr 56px; align-items: center; gap: 8px; padding: 4px 0; font-size: 12px; }
+.axis .track { position: relative; height: 8px; border-radius: 4px; background: var(--bg-elev-2); overflow: hidden; }
+.axis .track::before { content: ""; position: absolute; left: 50%; top: 0; bottom: 0; width: 1px; background: var(--border-strong); }
+.axis .fill { position: absolute; top: 0; bottom: 0; background: var(--accent); }
+.axis .val { text-align: right; font-family: var(--mono); color: var(--text-muted); }
+
+.btn-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(70px, 1fr)); gap: 6px; }
+.btn-cell { padding: 5px 6px; border-radius: 8px; border: 1px solid var(--border); background: var(--bg-elev-2); font-size: 11.5px; display: flex; justify-content: space-between; gap: 4px; }
+.btn-cell.on { border-color: var(--accent); background: var(--accent-soft); }
+.btn-cell span:last-child { font-family: var(--mono); color: var(--text-muted); }

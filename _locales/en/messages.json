@@ -1,0 +1,989 @@
+{
+  "extension_name": {
+    "message": "CloudPad: Keyboard & Mouse for Cloud Gaming"
+  },
+  "extension_short_name": {
+    "message": "CloudPad"
+  },
+  "extension_description": {
+    "message": "Play Xbox Cloud Gaming with keyboard and mouse. Presets, per-game auto-switch, precise mouse aim and an offline controller tester."
+  },
+  "action_title": {
+    "message": "CloudPad: keyboard & mouse controls"
+  },
+  "command_toggle": {
+    "message": "Turn CloudPad on or off"
+  },
+  "command_next": {
+    "message": "Next preset"
+  },
+  "command_prev": {
+    "message": "Previous preset"
+  },
+  "command_cheatsheet": {
+    "message": "Show or hide the controls cheat sheet"
+  },
+  "cancel": {
+    "message": "Cancel"
+  },
+  "close": {
+    "message": "Close"
+  },
+  "save": {
+    "message": "Save"
+  },
+  "create": {
+    "message": "Create"
+  },
+  "delete": {
+    "message": "Delete"
+  },
+  "change": {
+    "message": "Change"
+  },
+  "undo": {
+    "message": "Undo"
+  },
+  "master_toggle": {
+    "message": "Turn CloudPad on or off"
+  },
+  "header_on": {
+    "message": "On: keyboard & mouse active"
+  },
+  "header_off": {
+    "message": "Off: controls passed to the page"
+  },
+  "menu_more": {
+    "message": "More options"
+  },
+  "menu_tester": {
+    "message": "Controller tester"
+  },
+  "menu_welcome": {
+    "message": "Getting started"
+  },
+  "menu_shortcuts": {
+    "message": "Keyboard shortcuts"
+  },
+  "menu_go_xcloud": {
+    "message": "Go to Xbox Cloud Gaming"
+  },
+  "menu_open_tab": {
+    "message": "Open in a tab"
+  },
+  "status_checking": {
+    "message": "Checking this tab…"
+  },
+  "status_no_xcloud_title": {
+    "message": "Open Xbox Cloud Gaming to play"
+  },
+  "status_no_xcloud_detail": {
+    "message": "CloudPad works on xbox.com/play."
+  },
+  "status_go_xcloud": {
+    "message": "Open"
+  },
+  "status_reload_title": {
+    "message": "Reload the Xbox tab"
+  },
+  "status_reload_detail": {
+    "message": "CloudPad was installed or updated after this page opened."
+  },
+  "status_reload_button": {
+    "message": "Reload"
+  },
+  "status_off_title": {
+    "message": "CloudPad is off"
+  },
+  "status_off_detail": {
+    "message": "Turn it on with the switch above."
+  },
+  "status_store_title": {
+    "message": "You're on xbox.com, not Cloud Gaming"
+  },
+  "status_playing": {
+    "message": "Playing $1"
+  },
+  "status_streaming": {
+    "message": "Game stream running"
+  },
+  "status_ready": {
+    "message": "Ready"
+  },
+  "status_ready_detail": {
+    "message": "Start a game and CloudPad connects automatically."
+  },
+  "chip_controller_connected": {
+    "message": "Controller connected"
+  },
+  "chip_controller_waiting": {
+    "message": "Waiting for the game"
+  },
+  "chip_mouse_captured": {
+    "message": "Mouse captured"
+  },
+  "chip_mouse_click": {
+    "message": "Click the game to aim"
+  },
+  "chip_mouse_unused": {
+    "message": "Mouse not used"
+  },
+  "preset_select": {
+    "message": "Active preset"
+  },
+  "preset_prev": {
+    "message": "Previous preset"
+  },
+  "preset_next": {
+    "message": "Next preset"
+  },
+  "preset_actions": {
+    "message": "Preset actions"
+  },
+  "preset_new": {
+    "message": "New preset…"
+  },
+  "preset_duplicate": {
+    "message": "Duplicate…"
+  },
+  "preset_rename": {
+    "message": "Rename…"
+  },
+  "preset_export": {
+    "message": "Export to file"
+  },
+  "preset_import": {
+    "message": "Import from file…"
+  },
+  "preset_restore": {
+    "message": "Restore defaults"
+  },
+  "preset_delete": {
+    "message": "Delete…"
+  },
+  "preset_name": {
+    "message": "Preset name"
+  },
+  "preset_template": {
+    "message": "Start from"
+  },
+  "preset_new_title": {
+    "message": "New preset"
+  },
+  "preset_new_default": {
+    "message": "My preset"
+  },
+  "template_blank": {
+    "message": "Empty (no bindings)"
+  },
+  "template_current": {
+    "message": "Copy of “$1”"
+  },
+  "preset_duplicate_title": {
+    "message": "Duplicate preset"
+  },
+  "preset_duplicate_button": {
+    "message": "Duplicate"
+  },
+  "preset_copy_of": {
+    "message": "$1 copy"
+  },
+  "preset_rename_title": {
+    "message": "Rename preset"
+  },
+  "preset_delete_title": {
+    "message": "Delete “$1”?"
+  },
+  "preset_delete_body": {
+    "message": "Its bindings and game links will be removed. You can undo this right after."
+  },
+  "preset_restore_title": {
+    "message": "Restore defaults?"
+  },
+  "preset_restore_body": {
+    "message": "All bindings and mouse settings go back to the built-in “$1” preset."
+  },
+  "preset_restore_button": {
+    "message": "Restore"
+  },
+  "preset_limit_reached": {
+    "message": "You've reached the preset limit. Delete a preset first."
+  },
+  "preset_name_shooter": {
+    "message": "Shooter (FPS / TPS)"
+  },
+  "preset_name_action": {
+    "message": "Action / Adventure"
+  },
+  "preset_name_racing": {
+    "message": "Racing"
+  },
+  "preset_name_classic": {
+    "message": "Classic (arrow keys)"
+  },
+  "game_playing": {
+    "message": "Now playing"
+  },
+  "game_autoload": {
+    "message": "Auto-load “$1” for this game"
+  },
+  "game_linked_here": {
+    "message": "“$1” loads automatically for this game."
+  },
+  "game_linked_other": {
+    "message": "Linked to “$1”. Turn on to link it to this preset instead."
+  },
+  "game_not_linked": {
+    "message": "Turn on to load “$1” whenever you play this game."
+  },
+  "game_autoswitch_off": {
+    "message": "Auto-load is turned off in Settings."
+  },
+  "game_autoswitch_paused": {
+    "message": "Auto-load is paused in Settings."
+  },
+  "link_move_title": {
+    "message": "Move the link to this preset?"
+  },
+  "link_move_body": {
+    "message": "$1 is already linked to “$2”."
+  },
+  "link_move_confirm": {
+    "message": "Move link"
+  },
+  "link_remove": {
+    "message": "Remove link"
+  },
+  "link_recent": {
+    "message": "Link a recent game to “$1”…"
+  },
+  "links_none": {
+    "message": "No games linked yet."
+  },
+  "links_recent_none": {
+    "message": "Games you play appear here so you can link them."
+  },
+  "tab_controls": {
+    "message": "Controls"
+  },
+  "tab_mouse": {
+    "message": "Mouse & keys"
+  },
+  "tab_settings": {
+    "message": "Settings"
+  },
+  "summary_mouse_on": {
+    "message": "Mouse moves the $1 · sensitivity $2"
+  },
+  "summary_mouse_off": {
+    "message": "Mouse aiming is off for this preset"
+  },
+  "summary_tune": {
+    "message": "Tune"
+  },
+  "group_leftStick": {
+    "message": "Left stick"
+  },
+  "group_rightStick": {
+    "message": "Right stick"
+  },
+  "group_face": {
+    "message": "Buttons"
+  },
+  "group_shoulders": {
+    "message": "Bumpers & triggers"
+  },
+  "group_dpad": {
+    "message": "D-pad"
+  },
+  "group_system": {
+    "message": "System"
+  },
+  "bind_none": {
+    "message": "Not bound"
+  },
+  "bind_add": {
+    "message": "Add binding"
+  },
+  "bind_add_for": {
+    "message": "Add binding for $1"
+  },
+  "bind_full": {
+    "message": "Up to 4 bindings per button"
+  },
+  "bind_remove": {
+    "message": "Remove $1"
+  },
+  "target_A": {
+    "message": "A"
+  },
+  "target_B": {
+    "message": "B"
+  },
+  "target_X": {
+    "message": "X"
+  },
+  "target_Y": {
+    "message": "Y"
+  },
+  "target_LB": {
+    "message": "Left bumper (LB)"
+  },
+  "target_RB": {
+    "message": "Right bumper (RB)"
+  },
+  "target_LT": {
+    "message": "Left trigger (LT)"
+  },
+  "target_RT": {
+    "message": "Right trigger (RT)"
+  },
+  "target_VIEW": {
+    "message": "View"
+  },
+  "target_MENU": {
+    "message": "Menu"
+  },
+  "target_GUIDE": {
+    "message": "Xbox button"
+  },
+  "target_LS": {
+    "message": "Left stick click"
+  },
+  "target_RS": {
+    "message": "Right stick click"
+  },
+  "target_DPAD_UP": {
+    "message": "D-pad up"
+  },
+  "target_DPAD_DOWN": {
+    "message": "D-pad down"
+  },
+  "target_DPAD_LEFT": {
+    "message": "D-pad left"
+  },
+  "target_DPAD_RIGHT": {
+    "message": "D-pad right"
+  },
+  "target_LS_UP": {
+    "message": "Left stick up"
+  },
+  "target_LS_DOWN": {
+    "message": "Left stick down"
+  },
+  "target_LS_LEFT": {
+    "message": "Left stick left"
+  },
+  "target_LS_RIGHT": {
+    "message": "Left stick right"
+  },
+  "target_RS_UP": {
+    "message": "Right stick up"
+  },
+  "target_RS_DOWN": {
+    "message": "Right stick down"
+  },
+  "target_RS_LEFT": {
+    "message": "Right stick left"
+  },
+  "target_RS_RIGHT": {
+    "message": "Right stick right"
+  },
+  "target_LS_WALK": {
+    "message": "Walk (hold to move slower)"
+  },
+  "rec_title": {
+    "message": "Bind: $1"
+  },
+  "rec_hotkey_title": {
+    "message": "Shortcut: $1"
+  },
+  "rec_prompt": {
+    "message": "Press a key, click, or scroll here"
+  },
+  "rec_prompt_keys": {
+    "message": "Press a key"
+  },
+  "rec_esc": {
+    "message": "Esc cancels"
+  },
+  "rec_conflict": {
+    "message": "“$1” is already used for: $2."
+  },
+  "rec_move": {
+    "message": "Move it here"
+  },
+  "rec_both": {
+    "message": "Use for both"
+  },
+  "rec_again": {
+    "message": "Choose another"
+  },
+  "rec_hotkey_taken": {
+    "message": "“$1” is already used by the other shortcut."
+  },
+  "rec_hotkey_conflict": {
+    "message": "“$1” is bound in: $2. While playing it will work as this shortcut instead."
+  },
+  "rec_use_anyway": {
+    "message": "Use anyway"
+  },
+  "validation_escape_not_allowed": {
+    "message": "Esc can't be bound: it always releases the mouse."
+  },
+  "validation_invalid_input": {
+    "message": "This input can't be used."
+  },
+  "validation_reserved_hotkey": {
+    "message": "“$1” is an in-game shortcut. Change it in Settings first."
+  },
+  "validation_name_required": {
+    "message": "Enter a name."
+  },
+  "validation_name_too_long": {
+    "message": "Use 60 characters or fewer."
+  },
+  "validation_name_invalid_chars": {
+    "message": "Remove < and > from the name."
+  },
+  "validation_name_not_unique": {
+    "message": "Another preset already has this name."
+  },
+  "mouse_card": {
+    "message": "Mouse"
+  },
+  "mouse_moves": {
+    "message": "Mouse moves"
+  },
+  "stick_right_short": {
+    "message": "Right stick"
+  },
+  "stick_left_short": {
+    "message": "Left stick"
+  },
+  "stick_right": {
+    "message": "right stick"
+  },
+  "stick_left": {
+    "message": "left stick"
+  },
+  "mouse_off": {
+    "message": "Off"
+  },
+  "mouse_sensitivity": {
+    "message": "Sensitivity"
+  },
+  "curve_label": {
+    "message": "How mouse speed maps to stick position"
+  },
+  "curve_slow": {
+    "message": "slow mouse"
+  },
+  "curve_fast": {
+    "message": "fast mouse"
+  },
+  "mouse_y_ratio": {
+    "message": "Vertical sensitivity"
+  },
+  "mouse_y_ratio_hint": {
+    "message": "Relative to horizontal. Below 1 makes up/down aiming calmer."
+  },
+  "mouse_anti_deadzone": {
+    "message": "Anti-deadzone"
+  },
+  "mouse_anti_deadzone_hint": {
+    "message": "Skips the game's stick deadzone so small movements still turn the camera."
+  },
+  "mouse_curve": {
+    "message": "Response curve"
+  },
+  "mouse_curve_hint": {
+    "message": "Above 1: more precision for small movements. Below 1: faster response."
+  },
+  "mouse_smoothing": {
+    "message": "Smoothing"
+  },
+  "mouse_smoothing_hint": {
+    "message": "Higher is smoother, lower is more direct."
+  },
+  "mouse_invert_y": {
+    "message": "Invert vertical axis"
+  },
+  "mouse_raw": {
+    "message": "Raw mouse input"
+  },
+  "mouse_raw_hint": {
+    "message": "Ignores Windows pointer acceleration for consistent aim."
+  },
+  "keyboard_card": {
+    "message": "Keyboard"
+  },
+  "kb_walk": {
+    "message": "Walk speed"
+  },
+  "kb_walk_hint": {
+    "message": "Left-stick strength while the Walk key is held."
+  },
+  "kb_socd": {
+    "message": "Opposite keys"
+  },
+  "kb_socd_hint": {
+    "message": "When left and right (or up and down) are held together."
+  },
+  "kb_socd_last": {
+    "message": "Last pressed wins"
+  },
+  "kb_socd_neutral": {
+    "message": "Cancel out"
+  },
+  "tips_title": {
+    "message": "Tips"
+  },
+  "tip_ingame_deadzone": {
+    "message": "In the game's settings, lower the stick deadzone and raise the look sensitivity."
+  },
+  "tip_ingame_adjust": {
+    "message": "While playing, hold $1 and use the arrow keys to adjust sensitivity (↑↓ ±1, ←→ ±10)."
+  },
+  "tip_tester": {
+    "message": "Use the controller tester to check your bindings without starting a game."
+  },
+  "settings_overlay": {
+    "message": "In-game overlay"
+  },
+  "set_toasts": {
+    "message": "Show notifications"
+  },
+  "set_mouse_hint": {
+    "message": "Show “click to capture mouse” hint"
+  },
+  "set_display": {
+    "message": "Input display"
+  },
+  "set_display_hint": {
+    "message": "Shows sticks and pressed buttons on screen while you play."
+  },
+  "set_display_corner": {
+    "message": "Input display position"
+  },
+  "set_display_preset": {
+    "message": "Input display for “$1”"
+  },
+  "display_global": {
+    "message": "Use global setting"
+  },
+  "display_none": {
+    "message": "Off"
+  },
+  "display_joystick": {
+    "message": "Sticks only"
+  },
+  "display_pressed": {
+    "message": "Buttons only"
+  },
+  "display_both": {
+    "message": "Sticks and buttons"
+  },
+  "corner_bl": {
+    "message": "Bottom left"
+  },
+  "corner_br": {
+    "message": "Bottom right"
+  },
+  "settings_games": {
+    "message": "Presets per game"
+  },
+  "set_autoswitch": {
+    "message": "Auto-load linked presets"
+  },
+  "set_autoswitch_hint": {
+    "message": "Switches to a game's linked preset when you launch it."
+  },
+  "set_autoswitch_pause": {
+    "message": "Pause auto-load"
+  },
+  "set_autoswitch_pause_hint": {
+    "message": "Keeps the current preset. Turns off again when you switch presets."
+  },
+  "settings_controller": {
+    "message": "Controller"
+  },
+  "set_controller_mode": {
+    "message": "Real controller"
+  },
+  "set_controller_mode_hint": {
+    "message": "What happens to a connected gamepad while CloudPad is on."
+  },
+  "controller_merge": {
+    "message": "Combine with keyboard & mouse"
+  },
+  "controller_virtual": {
+    "message": "Hide it"
+  },
+  "set_keyboard_lock": {
+    "message": "Capture browser shortcuts in fullscreen"
+  },
+  "set_keyboard_lock_hint": {
+    "message": "Keys like Ctrl+W go to the game instead of the browser. Hold Esc to leave fullscreen."
+  },
+  "settings_shortcuts": {
+    "message": "Shortcuts"
+  },
+  "hotkey_cheatsheet": {
+    "message": "Cheat sheet (hold)"
+  },
+  "hotkey_cheatsheet_hint": {
+    "message": "Hold to see all controls while playing."
+  },
+  "hotkey_sensitivity": {
+    "message": "Adjust sensitivity (hold)"
+  },
+  "hotkey_sensitivity_hint": {
+    "message": "Hold, then use the arrow keys in-game."
+  },
+  "hotkey_none": {
+    "message": "None"
+  },
+  "hotkey_clear": {
+    "message": "Remove shortcut"
+  },
+  "shortcut_not_set": {
+    "message": "Not set"
+  },
+  "shortcuts_change": {
+    "message": "Change browser shortcuts"
+  },
+  "settings_language": {
+    "message": "Language & display"
+  },
+  "set_language": {
+    "message": "Language"
+  },
+  "lang_auto": {
+    "message": "Same as browser"
+  },
+  "set_translate_keys": {
+    "message": "Translate key names"
+  },
+  "set_layout_labels": {
+    "message": "Show keys as on my keyboard"
+  },
+  "set_layout_labels_hint": {
+    "message": "Uses your keyboard layout (for example AZERTY) for key names."
+  },
+  "set_theme": {
+    "message": "Theme"
+  },
+  "theme_auto": {
+    "message": "Same as browser"
+  },
+  "theme_dark": {
+    "message": "Dark"
+  },
+  "theme_light": {
+    "message": "Light"
+  },
+  "settings_backup": {
+    "message": "Backup"
+  },
+  "backup_desc": {
+    "message": "Save all presets and settings to a file, or restore them."
+  },
+  "backup_export": {
+    "message": "Export everything"
+  },
+  "backup_import": {
+    "message": "Import file"
+  },
+  "backup_reset": {
+    "message": "Reset everything"
+  },
+  "reset_title": {
+    "message": "Reset CloudPad?"
+  },
+  "reset_body": {
+    "message": "All presets, game links and settings are replaced with the defaults. Export a backup first if you want to keep them."
+  },
+  "reset_confirm": {
+    "message": "Reset"
+  },
+  "settings_about": {
+    "message": "About"
+  },
+  "about_version": {
+    "message": "CloudPad version $1"
+  },
+  "about_privacy": {
+    "message": "CloudPad works entirely on your device. It has no servers, no accounts and no tracking."
+  },
+  "import_title": {
+    "message": "Import a preset or backup"
+  },
+  "import_desc": {
+    "message": "Choose a file exported from CloudPad."
+  },
+  "import_drop": {
+    "message": "Drop a .json file here"
+  },
+  "import_choose": {
+    "message": "Choose file"
+  },
+  "import_error_invalid": {
+    "message": "This file isn't a valid CloudPad file."
+  },
+  "import_error_newer": {
+    "message": "This file comes from a newer CloudPad version. Update the extension first."
+  },
+  "import_error_unknown_format": {
+    "message": "This file isn't a CloudPad preset or backup."
+  },
+  "import_backup_title": {
+    "message": "Restore this backup?"
+  },
+  "import_backup_body": {
+    "message": "Your presets, game links and settings will be replaced ($1 presets in the file)."
+  },
+  "import_backup_confirm": {
+    "message": "Restore"
+  },
+  "snack_saved": {
+    "message": "Saved"
+  },
+  "snack_undone": {
+    "message": "Change undone"
+  },
+  "snack_deleted": {
+    "message": "Deleted “$1”"
+  },
+  "snack_exported": {
+    "message": "Exported “$1”"
+  },
+  "snack_backup_exported": {
+    "message": "Backup exported"
+  },
+  "snack_imported": {
+    "message": "Imported “$1”"
+  },
+  "snack_backup_restored": {
+    "message": "Backup restored"
+  },
+  "snack_linked": {
+    "message": "$1 linked"
+  },
+  "snack_reset": {
+    "message": "CloudPad was reset"
+  },
+  "error_storage": {
+    "message": "Couldn't save. Please try again."
+  },
+  "toast_enabled": {
+    "message": "CloudPad on · $1"
+  },
+  "toast_disabled": {
+    "message": "CloudPad off: keyboard and mouse go to the page"
+  },
+  "toast_preset_activated": {
+    "message": "“$1” preset activated"
+  },
+  "toast_preset_autoloaded": {
+    "message": "“$1” loaded for $2"
+  },
+  "toast_mouse_captured": {
+    "message": "Mouse captured · press Esc to release"
+  },
+  "toast_mouse_captured_hold": {
+    "message": "Mouse captured · hold Esc to release"
+  },
+  "toast_mouse_released": {
+    "message": "Mouse released · click the game to aim again"
+  },
+  "toast_lock_denied": {
+    "message": "Mouse capture is blocked for this site. Allow “Pointer lock” in the site settings (icon left of the address bar)."
+  },
+  "toast_lock_cooldown": {
+    "message": "Wait a moment, then click the game again."
+  },
+  "toast_lock_other": {
+    "message": "Couldn't capture the mouse. Click the game again."
+  },
+  "toast_sensitivity_unavailable": {
+    "message": "This preset doesn't use the mouse for a stick."
+  },
+  "toast_sensitivity_saved": {
+    "message": "Mouse sensitivity saved: $1"
+  },
+  "toast_betterxcloud": {
+    "message": "Better xCloud's mouse & keyboard feature is on. Turn it off to avoid double input with CloudPad."
+  },
+  "hint_click_to_capture": {
+    "message": "Click the game to play with your mouse"
+  },
+  "sens_title": {
+    "message": "Mouse sensitivity"
+  },
+  "sens_hint": {
+    "message": "↑↓ ±1 · ←→ ±10 · release $1 to save"
+  },
+  "sheet_title": {
+    "message": "Controls"
+  },
+  "sheet_hold_hint": {
+    "message": "Release $1 to hide"
+  },
+  "sheet_pinned_hint": {
+    "message": "Use the cheat-sheet shortcut again to hide"
+  },
+  "sheet_mouse_moves": {
+    "message": "Mouse"
+  },
+  "sheet_no_bindings": {
+    "message": "This preset has no bindings yet."
+  },
+  "notice_reload_title": {
+    "message": "CloudPad was updated or turned off"
+  },
+  "notice_reload_body": {
+    "message": "Reload this page to keep playing with keyboard and mouse."
+  },
+  "notice_reload_button": {
+    "message": "Reload page"
+  },
+  "notice_dismiss": {
+    "message": "Dismiss"
+  },
+  "notice_not_detected_title": {
+    "message": "Controller not picked up yet"
+  },
+  "notice_not_detected_body": {
+    "message": "The game hasn't read the virtual controller. If your keys don't work, reload the page."
+  },
+  "tester_title": {
+    "message": "Controller tester"
+  },
+  "tester_subtitle": {
+    "message": "Try your bindings here. No Xbox account needed."
+  },
+  "tester_preset": {
+    "message": "Active preset"
+  },
+  "tester_edit": {
+    "message": "Edit presets"
+  },
+  "tester_off_banner": {
+    "message": "CloudPad is turned off. The tester still works, but games won't see the controller until you turn it on."
+  },
+  "tester_turn_on": {
+    "message": "Turn on"
+  },
+  "tester_capture": {
+    "message": "Click the controller to capture the mouse"
+  },
+  "tester_release": {
+    "message": "Esc releases it"
+  },
+  "tester_last_input": {
+    "message": "Last input"
+  },
+  "tester_status": {
+    "message": "Status"
+  },
+  "tester_engine": {
+    "message": "Virtual controller"
+  },
+  "tester_engine_on": {
+    "message": "Connected"
+  },
+  "tester_engine_off": {
+    "message": "Not connected"
+  },
+  "tester_rate": {
+    "message": "State updates / second"
+  },
+  "tester_mouse": {
+    "message": "Mouse"
+  },
+  "tester_mouse_unused": {
+    "message": "Not used by this preset"
+  },
+  "tester_real": {
+    "message": "Real controller"
+  },
+  "tester_real_merge": {
+    "message": "Combined"
+  },
+  "tester_real_hidden": {
+    "message": "Hidden"
+  },
+  "tester_axes": {
+    "message": "Sticks"
+  },
+  "tester_buttons": {
+    "message": "Buttons"
+  },
+  "tester_tuning": {
+    "message": "Quick tuning"
+  },
+  "tester_tuning_hint": {
+    "message": "Saved to the active preset. Move the mouse in circles to check the feel."
+  },
+  "welcome_title": {
+    "message": "Welcome to CloudPad"
+  },
+  "welcome_lead": {
+    "message": "Play Xbox Cloud Gaming with your keyboard and mouse. CloudPad turns them into a controller the game understands."
+  },
+  "welcome_go": {
+    "message": "Open Xbox Cloud Gaming"
+  },
+  "welcome_tester": {
+    "message": "Try the controller tester"
+  },
+  "welcome_step1_title": {
+    "message": "Pin CloudPad"
+  },
+  "welcome_step1_body": {
+    "message": "Click the puzzle-piece icon in the toolbar and pin CloudPad, so its settings are one click away."
+  },
+  "welcome_step2_title": {
+    "message": "Start a game"
+  },
+  "welcome_step2_body": {
+    "message": "Open xbox.com/play and launch any game that supports controllers. CloudPad connects a virtual controller automatically."
+  },
+  "welcome_step3_title": {
+    "message": "Click to aim"
+  },
+  "welcome_step3_body": {
+    "message": "Click the game to capture the mouse. Press Esc to release it (hold Esc in fullscreen)."
+  },
+  "welcome_step4_title": {
+    "message": "Make it yours"
+  },
+  "welcome_step4_body": {
+    "message": "Pick a preset, change any key, tune the mouse, and link presets to games so they load automatically."
+  },
+  "welcome_shortcuts": {
+    "message": "Shortcuts"
+  },
+  "welcome_hold": {
+    "message": "Hold $1"
+  },
+  "welcome_hold_arrows": {
+    "message": "Hold $1 + arrow keys"
+  },
+  "welcome_tips": {
+    "message": "Tips for the best aim"
+  },
+  "welcome_tip1": {
+    "message": "In each game, lower the stick deadzone and raise the look sensitivity; then fine-tune CloudPad's mouse sensitivity."
+  },
+  "welcome_tip2": {
+    "message": "Keep “Raw mouse input” on so Windows pointer acceleration doesn't change your aim."
+  },
+  "welcome_tip3": {
+    "message": "If small mouse movements don't move the camera, raise the anti-deadzone in the Mouse & keys tab."
+  },
+  "welcome_tip4": {
+    "message": "Play in fullscreen: CloudPad then also captures browser shortcuts like Ctrl+W, so a crouch key can't close your tab."
+  }
+}

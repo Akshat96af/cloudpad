@@ -1,0 +1,60 @@
+{
+  "manifest_version": 3,
+  "name": "__MSG_extension_name__",
+  "short_name": "__MSG_extension_short_name__",
+  "description": "__MSG_extension_description__",
+  "version": "1.0.0",
+  "default_locale": "en",
+  "minimum_chrome_version": "116",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "__MSG_action_title__",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png"
+    }
+  },
+  "background": {
+    "service_worker": "background/service-worker.js",
+    "type": "module"
+  },
+  "permissions": ["storage", "scripting"],
+  "host_permissions": ["https://www.xbox.com/*", "https://play.xbox.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://www.xbox.com/*", "https://play.xbox.com/*"],
+      "js": ["content/page-world.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "matches": ["https://www.xbox.com/*", "https://play.xbox.com/*"],
+      "js": ["shared/constants.js", "shared/profiles.js", "shared/i18n.js", "content/bridge.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "commands": {
+    "toggle-enabled": {
+      "suggested_key": { "default": "Alt+Shift+K" },
+      "description": "__MSG_command_toggle__"
+    },
+    "preset-next": {
+      "suggested_key": { "default": "Alt+Shift+Period" },
+      "description": "__MSG_command_next__"
+    },
+    "preset-prev": {
+      "suggested_key": { "default": "Alt+Shift+Comma" },
+      "description": "__MSG_command_prev__"
+    },
+    "toggle-cheatsheet": {
+      "suggested_key": { "default": "Alt+Shift+H" },
+      "description": "__MSG_command_cheatsheet__"
+    }
+  }
+}
